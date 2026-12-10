@@ -1,36 +1,39 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "best-budget-web-hosting-2026",
+    "title": "Best Budget Web Hosting Compared: 2026",
+    "date": "2026-12-08",
+    "category": "hosting-reviews",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "hosting",
+      "comparison",
+      "budget",
+      "web"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "WebAdvisor Editors",
+    "featuredImage": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXNpZ24lMjBsYXB0b3B8ZW58MHwwfHx8MTc5NjkxNzM4M3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "Budget hosting has grown up: what £3-6/month actually buys now, the renewal-price trap that doubles bills in year two, and when cheap hosting quietly costs you rankings.",
+    "content": "# Best Budget Web Hosting Compared: 2026\n\nThe gap between £4/month hosting and £40/month hosting has narrowed to a list of specific, checkable things. Here's what actually differs — and the year-two trap that defines the whole category.\n\n## What Cheap Hosting Does Well Now\n\nLet's give the cheap tier its due: for a brochure site, a blog, or a small store, today's £3-6 plans deliver SSL, daily-ish backups, decent uptime and one-click installs. The technology (LiteSpeed servers, NVMe storage) trickled down. Most sites never outgrow this tier.\n\n## The Three Real Differences\n\n| Factor | Budget hosting | Premium hosting |\n|---|---|---|\n| Renewal price | **Often 3× the intro price** | Flatter pricing curve |\n| Support | Ticket queues, script readers | People who fix things |\n| Neighbour quality | Overloaded shared boxes | Managed density |\n\n**The renewal trap is the category's business model.** Year one at £2.99 becomes year two at £8.99. The defence: check renewal pricing *before* buying (it's on the pricing page, in the fine print), and calendar a migration-or-renewal decision for month 10.\n\n## The Support Reality\n\nThe honest test of any host: what happens at 2am when the site is down? Budget-tier support is a queue and a script. For a hobby site that's an acceptable trade. For anything earning money, it isn't — and this, not speed specs, is the real upgrade argument.\n\n## The Performance Caveat\n\nSlow hosting measurably costs rankings — Google's page experience metrics include load time. But the dominant cause of slow WordPress sites isn't the server: it's unmanaged plugins, unoptimised images and missing caching. Fix those (free) before paying for hosting headroom you won't use.\n\n## The Buying Checklist\n\n1. **Renewal price, confirmed** — the only number that matters for total cost\n2. **Free migrations** in, and honest export paths out (a host that locks you in is telling you something)\n3. **Backups**: daily, restorable by you, without a support ticket\n4. **Staging environment** — the budget feature most worth insisting on\n\n## Verdict\n\nFor blogs, portfolios and brochure sites: today's budget tier is genuinely good — buy on renewal price and stop worrying. For revenue sites: mid-tier managed hosting is one of the few infrastructure upgrades that pays for itself, in support minutes and sleep. The category finally has honest options at both ends.\n\n---\n\n*Cover photo: Photo by Kari Shea on Unsplash*",
+    "rating": 4.3,
+    "price": "£2-6/mo",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "wordpress-vs-website-builders",
+    "title": "WordPress vs Website Builders: Pick Your Path",
+    "date": "2026-12-09",
+    "category": "web-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "wordpress",
+      "website builders",
+      "comparison",
+      "guide"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "WebAdvisor Editors",
+    "featuredImage": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3ZWIlMjBkZXNpZ24lMjBsYXB0b3B8ZW58MHwwfHx8MTc5NjkxNzM4M3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The founding decision of every new website, decided by your actual situation: who maintains it, what it must do, and how much you value owning the thing outright.",
+    "content": "# WordPress vs Website Builders: Pick Your Path\n\nThis debate generates more heat than it deserves. Both paths build perfectly good websites; they optimise for different lives. Match the tool to your situation and the debate evaporates.\n\n## The Honest Trade\n\n| Factor | WordPress | Builders (Squarespace/Wix etc.) |\n|---|---|---|\n| Time to first good site | Days | **Hours** |\n| Design flexibility | Unlimited | Constrained but excellent |\n| Monthly cost | Hosting (~£4) + domain | One subscription |\n| Maintenance burden | **Yours** — updates, backups, security | Theirs |\n| Owning the site | Fully portable, yours forever | Portable-ish, on their terms |\n| Lock-in | None | Real — migrations are rebuilds |\n\n## Choose the Builder If\n\n- The site must exist this weekend, looking professional\n- Nobody involved wants a maintenance hobby\n- The design bar is \"clearly good,\" not \"specifically ours\"\n- E-commerce is simple (a handful of products)\n\nBuilders deliver 90% of what most people need at 20% of the effort. That's not a compromise — it's the correct engineering trade for most small sites.\n\n## Choose WordPress If\n\n- The site is a long-term asset you intend to grow for years\n- You need specific functionality (memberships, complex directories, editorial workflows)\n- SEO content volume is the strategy — WordPress's publishing pipeline is still the industry's reference\n- You want the site portable between hosts, designers and decades\n\n## The Cost Truth Nobody Includes\n\nWordPress's \"cheaper\" headline price hides the real costs: a premium theme (~£50), possibly a page builder plugin, your time on updates and security, and an emergency fund for when a plugin update breaks something at an inconvenient hour. Builders include all of that in the subscription. Over three years, costs converge; **over ten years, WordPress wins on capability, builders win on sanity.**\n\n## Our Recommendation\n\nFirst site, simple needs, no maintenance appetite → builder, done by Sunday.\nContent-driven, long-horizon, or functionality-heavy → WordPress, and budget a weekend to learn it properly.\n\nAnd the real secret: the tool matters less than shipping. A finished builder site beats an unfinished WordPress ambition every time. Pick a lane, launch, and iterate.\n\n---\n\n*Cover photo: Photo by Christopher Gower on Unsplash*",
+    "rating": 4.4,
     "pinned": false
   }
 ]
