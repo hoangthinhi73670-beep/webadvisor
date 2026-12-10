@@ -32,5 +32,27 @@
       "email marketing for sites",
       "website speed tools"
     ]
+  },
+  {
+    "slug": "site-speed-guides",
+    "name": "Site Speed Guides",
+    "keywords": [
+      "website speed guide",
+      "core web vitals guide",
+      "image optimization guide",
+      "caching explained guide",
+      "site speed test tools"
+    ]
+  },
+  {
+    "slug": "website-security",
+    "name": "Website Security",
+    "keywords": [
+      "website security basics",
+      "ssl certificate guide",
+      "wordpress security guide",
+      "backup strategy guide",
+      "malware recovery guide"
+    ]
   }
 ]

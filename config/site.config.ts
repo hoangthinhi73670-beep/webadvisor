@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'web-tools',
       description: 'Web Tools articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Site Speed Guides',
+      slug: 'site-speed-guides',
+      description: 'Site Speed Guides articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Website Security',
+      slug: 'website-security',
+      description: 'Website Security articles and buying advice',
+    },
   ],
 };
 
