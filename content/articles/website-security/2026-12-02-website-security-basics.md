@@ -6,7 +6,7 @@ category: "website-security"
 author: "WebAdvisor Editors"
 date: "2026-12-02"
 tags: ["security", "ssl", "backups", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1517026575980-3e1e2dedeab4?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3ZWJzaXRlJTIwc3BlZWQlMjBwZXJmb3JtYW5jZXxlbnwwfDB8fHwxNzk2OTIxOTIyfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/website-security/seed_1ad5ccbb1c.jpg"
 ---
 
 # Website Security: The 20-Minute Basics

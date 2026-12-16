@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["domains", "registrars", "comparison", "review"]
 rating: 4.1
 price: "£8-15/yr"
-featuredImage: "https://images.unsplash.com/photo-1519222970733-f546218fa6d7?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHx3ZWJzaXRlJTIwZGVzaWduJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTkxMjR8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/hosting-reviews/seed_96cbd8af40.jpg"
 ---
 
 # Domain Registrars Compared: The Fine Print Decides

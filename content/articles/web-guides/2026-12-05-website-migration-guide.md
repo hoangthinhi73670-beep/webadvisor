@@ -6,7 +6,7 @@ category: "web-guides"
 author: "WebAdvisor Editors"
 date: "2026-12-05"
 tags: ["migration", "dns", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1487338875411-8880f74114a2?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHx3ZWJzaXRlJTIwZGVzaWduJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTkxMjR8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/web-guides/seed_1bcd90e606.jpg"
 ---
 
 # How to Migrate a Website Without Losing Anything

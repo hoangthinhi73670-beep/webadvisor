@@ -6,7 +6,7 @@ category: "web-guides"
 author: "WebAdvisor Editors"
 date: "2026-12-03"
 tags: ["costs", "budgeting", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1487014679447-9f8336841d58?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3ZWJzaXRlJTIwZGVzaWduJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTkxMjR8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/web-guides/seed_3e1b57b839.jpg"
 ---
 
 # What a Website Actually Costs in 2026

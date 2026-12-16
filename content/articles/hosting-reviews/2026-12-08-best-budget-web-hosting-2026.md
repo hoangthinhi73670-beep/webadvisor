@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["hosting", "comparison", "budget", "web"]
 rating: 4.3
 price: "£2-6/mo"
-featuredImage: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXNpZ24lMjBsYXB0b3B8ZW58MHwwfHx8MTc5NjkxNzM4M3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/hosting-reviews/seed_a49f4dc301.jpg"
 pinned: true
 ---
 

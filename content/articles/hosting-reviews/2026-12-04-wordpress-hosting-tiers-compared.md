@@ -8,7 +8,7 @@ date: "2026-12-04"
 tags: ["hosting", "wordpress", "comparison", "review"]
 rating: 4.2
 price: "£3-30/mo"
-featuredImage: "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3ZWJzaXRlJTIwZGVzaWduJTIwc2NyZWVufGVufDB8MHx8fDE3OTY5MTkxMjR8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/hosting-reviews/seed_ae9f6d592d.jpg"
 ---
 
 # WordPress Hosting Tiers: What Each Actually Fixes
