@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["hosting","review","builder"],
-    guides: ["web","guide","tools"],
+    destinations: ["hosting-review","comparison","tool"],
+    guides: ["guide","speed"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Build a Better Website',
-    heroFallbackDescription: 'Hosting reviews and site-building guides, tested and ranked.',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from WebAdvisor.',
     heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Advised',
-    featuredTitle: 'Top Picks',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Compared',
-    destinationsTitle: 'Hosting & Builder Reviews',
-    destinationsSubtitle: 'Where to host and what to build with',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Builder Comparisons tested side by side, priced honestly',
 
-    guidesEyebrow: 'Build',
-    guidesTitle: 'Website Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Web Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Deploying',
-    emptyStateDescription: 'Fresh web guides are being deployed now.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Launch Smarter',
-    newsletterDescription: 'Hosting picks and site-building guides, monthly',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

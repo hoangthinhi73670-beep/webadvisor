@@ -1,58 +1,65 @@
-[
-  {
-    "slug": "hosting-reviews",
-    "name": "Hosting Reviews",
-    "keywords": [
-      "best web hosting 2026",
-      "budget hosting comparison",
-      "wordpress hosting review",
-      "website builder comparison",
-      "domain registrar review",
-      "managed vs shared hosting"
-    ]
-  },
-  {
-    "slug": "web-guides",
-    "name": "Website Guides",
-    "keywords": [
-      "how to build a website",
-      "website cost guide",
-      "wordpress beginner guide",
-      "site migration guide",
-      "website planning basics"
-    ]
-  },
-  {
-    "slug": "web-tools",
-    "name": "Web Tools",
-    "keywords": [
-      "best website tools",
-      "form builder comparison",
-      "analytics tools comparison",
-      "email marketing for sites",
-      "website speed tools"
-    ]
-  },
-  {
-    "slug": "site-speed-guides",
-    "name": "Site Speed Guides",
-    "keywords": [
-      "website speed guide",
-      "core web vitals guide",
-      "image optimization guide",
-      "caching explained guide",
-      "site speed test tools"
-    ]
-  },
-  {
-    "slug": "website-security",
-    "name": "Website Security",
-    "keywords": [
-      "website security basics",
-      "ssl certificate guide",
-      "wordpress security guide",
-      "backup strategy guide",
-      "malware recovery guide"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "web hosting and site builders",
+  "rss_sources": [
+    "https://wptavern.com/feed/",
+    "https://css-tricks.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "hosting-reviews",
+      "name": "Hosting Reviews",
+      "keywords": [
+        "hosting honest review",
+        "best budget hosting",
+        "hosting renewal price review",
+        "managed hosting worth it",
+        "host support review"
+      ]
+    },
+    {
+      "slug": "builder-comparisons",
+      "name": "Builder Comparisons",
+      "keywords": [
+        "website builder comparison",
+        "wix vs squarespace comparison",
+        "wordpress vs site builder",
+        "best builder for ecommerce compared",
+        "builder pricing compared"
+      ]
+    },
+    {
+      "slug": "web-guides",
+      "name": "Web Guides",
+      "keywords": [
+        "first website guide",
+        "domain buying guide",
+        "ssl guide",
+        "site launch checklist",
+        "website costs guide"
+      ]
+    },
+    {
+      "slug": "web-tools",
+      "name": "Web Tools",
+      "keywords": [
+        "web tool review worth it",
+        "best free web tools",
+        "email tool for sites",
+        "form tool comparison",
+        "analytics tool picks"
+      ]
+    },
+    {
+      "slug": "site-speed-guides",
+      "name": "Speed Guides",
+      "keywords": [
+        "site speed guide",
+        "core web vitals guide",
+        "image optimisation guide",
+        "caching explained guide",
+        "speed tool comparison"
+      ]
+    }
+  ]
+}

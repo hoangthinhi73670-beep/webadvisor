@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'Hosting Reviews',
       slug: 'hosting-reviews',
-      description: 'Hosting Reviews articles and buying advice',
+      description: 'Hosting reviewed on speed, support and renewal price',
     },
     {
       id: 'category-2',
-      name: 'Website Guides',
-      slug: 'web-guides',
-      description: 'Website Guides articles and buying advice',
+      name: 'Builder Comparisons',
+      slug: 'builder-comparisons',
+      description: 'Site builders compared head to head',
     },
     {
       id: 'category-3',
-      name: 'Web Tools',
-      slug: 'web-tools',
-      description: 'Web Tools articles and buying advice',
+      name: 'Web Guides',
+      slug: 'web-guides',
+      description: 'Getting a site up without the rabbit holes',
     },
     {
       id: 'category-4',
-      name: 'Site Speed Guides',
-      slug: 'site-speed-guides',
-      description: 'Site Speed Guides articles and buying advice',
+      name: 'Web Tools',
+      slug: 'web-tools',
+      description: 'The tools worth adding to your stack',
     },
     {
       id: 'category-5',
-      name: 'Website Security',
-      slug: 'website-security',
-      description: 'Website Security articles and buying advice',
+      name: 'Speed Guides',
+      slug: 'site-speed-guides',
+      description: 'Faster sites with measurable wins',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {
