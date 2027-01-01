@@ -1,5 +1,5 @@
 ---
-title: "What a Website Actually Costs in 2026"
+title: "What a Website Actually Costs"
 slug: "website-cost-guide-2026"
 excerpt: "The real line-by-line cost of running a website — from the £40/year minimal stack to the £5,000 agency build — and where each tier stops making sense."
 category: "web-guides"

@@ -1,5 +1,5 @@
 ---
-title: "Best Budget Web Hosting Compared: 2025"
+title: "Best Budget Web Hosting Compared"
 slug: "best-budget-web-hosting-2026"
 excerpt: "Budget hosting has grown up: what £3-6/month actually buys now, the renewal-price trap that doubles bills in year two, and when cheap hosting quietly costs you rankings."
 category: "hosting-reviews"
